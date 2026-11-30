@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Productivity Demographics</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="productivity_demographics.html" class="active">Productivity Demographics</a>
+    <a href="stress_productivity.html">Stress Heat Map</a>
+    <a href="occupation_bars.html">By Occupation</a>
+    <a href="demographics.html">Well Being Demographics</a>
+    <a href="depression_time.html">Depression by Social Media Time</a>
+    <a href="sleep_time.html">Sleep Issues</a>
+    <a href="wellbeing_occupation.html">Well-Being by Occupation</a>
+    <a href="all_questions.html">All Questions</a>
+  </nav>
+
+  <main>
+    <h1>Demographics of the Social Media vs. Productivity Dataset</h1>
+    <p class="caption">Who is in the data (social_media_vs_productivity_cleaned.csv). Hover over any bar, point or slice for details.</p>
+
+    <div class="chart-grid">
+      <div class="chart-card">
+        <h2>Distribution of Age</h2>
+        <div id="age-chart">Loading data...</div>
+      </div>
+      <div class="chart-card">
+        <h2>Average Stress Level by Age</h2>
+        <div id="stress-chart">Loading data...</div>
+      </div>
+      <div class="chart-card">
+        <h2>Distribution of Gender</h2>
+        <div id="gender-chart">Loading data...</div>
+      </div>
+      <div class="chart-card">
+        <h2>Distribution of Job Type</h2>
+        <div id="job-chart">Loading data...</div>
+      </div>
+    </div>
+  </main>
+
+  <div id="tooltip"></div>
+
+  <script src="js/common.js"></script>
+  <script src="js/productivity_demographics.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Productivity and Stress by Occupation</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="productivity_demographics.html">Productivity Demographics</a>
+    <a href="stress_productivity.html">Stress Heat Map</a>
+    <a href="occupation_bars.html" class="active">By Occupation</a>
+    <a href="demographics.html">Well Being Demographics</a>
+    <a href="depression_time.html">Depression by Social Media Time</a>
+    <a href="sleep_time.html">Sleep Issues</a>
+    <a href="wellbeing_occupation.html">Well-Being by Occupation</a>
+    <a href="all_questions.html">All Questions</a>
+  </nav>
+
+  <main>
+    <h1>Actual Productivity and Stress Level by Occupation</h1>
+    <p class="caption">
+      <span class="key" style="background:#f28e2b"></span> Avg. actual productivity
+      <span class="key" style="background:#4e79a7"></span> Avg. stress level
+    </p>
+
+    <div id="chart">Loading data...</div>
+  </main>
+
+  <div id="tooltip"></div>
+
+  <script src="js/common.js"></script>
+  <script src="js/occupation_bars.js"></script>
+</body>
+</html>
